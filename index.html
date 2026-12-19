@@ -1,67 +1,704 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Home | nCloudxel Academy</title><meta name="description" content="Practical technology learning from nCloudxel Academy.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/css/style.css"></head><body><header class="site-header"><div class="container header-inner">
-<a class="brand" href="/" aria-label="nCloudxel Academy home"><span class="brand-main">ncloudxel<span> academy</span></span><span class="brand-sub">LEARN • BUILD • GROW</span></a>
-<button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
-<nav class="nav" aria-label="Main navigation"><a href="/">Home</a><a href="/courses/">Courses</a><a href="/learning-paths/">Learning Paths</a><a href="/about/">About</a><a class="nav-cta" href="/contact/">Enquire now →</a></nav>
-</div></header>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | nCloudxel Academy – Build practical cloud & AI skills</title>
+  <meta name="description" content="Practical technology learning from nCloudxel Academy: cloud, DevOps, AI, and programming courses. Structured learning paths for beginners to experts.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    /* ----- RESET & BASE ----- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #0b0f17;
+      color: #eef2f8;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* ----- TYPOGRAPHY & COLORS ----- */
+    .eyebrow {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      color: #75a9ff;
+      display: inline-block;
+      margin-bottom: 12px;
+    }
+
+    h1, h2, h3, h4 {
+      font-weight: 700;
+      line-height: 1.2;
+      color: #ffffff;
+    }
+
+    h1 {
+      font-size: clamp(2.4rem, 5vw, 3.8rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    h1 span {
+      color: #75a9ff;
+    }
+
+    h2 {
+      font-size: clamp(1.8rem, 3.5vw, 2.5rem);
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    h3 {
+      font-size: 1.3rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    p {
+      color: #b8c6d9;
+    }
+
+    .lead {
+      font-size: 1.15rem;
+      max-width: 720px;
+      margin: 20px 0 32px;
+      color: #cbd5e1;
+    }
+
+    /* ----- BUTTONS ----- */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 14px 30px;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 1rem;
+      transition: all 0.2s ease;
+      border: 1px solid transparent;
+    }
+
+    .btn-primary {
+      background: #4f8cff;
+      color: #fff;
+      box-shadow: 0 8px 20px rgba(79, 140, 255, 0.25);
+    }
+
+    .btn-primary:hover {
+      background: #3b7ae0;
+      transform: translateY(-2px);
+      box-shadow: 0 12px 24px rgba(79, 140, 255, 0.35);
+    }
+
+    .btn-secondary {
+      background: transparent;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: #eef2f8;
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.05);
+      border-color: #75a9ff;
+    }
+
+    /* ----- HEADER ----- */
+    .site-header {
+      padding: 20px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+      background: #0b0f17;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+    }
+
+    .brand-main {
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: #fff;
+      letter-spacing: -0.5px;
+    }
+
+    .brand-main span {
+      color: #75a9ff;
+    }
+
+    .brand-sub {
+      font-size: 0.7rem;
+      letter-spacing: 1px;
+      color: #8b9bb5;
+      text-transform: uppercase;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+    }
+
+    .nav a {
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: #cbd5e1;
+      transition: color 0.2s;
+    }
+
+    .nav a:hover {
+      color: #fff;
+    }
+
+    .nav-cta {
+      background: #4f8cff;
+      padding: 10px 24px;
+      border-radius: 50px;
+      color: #fff !important;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    .nav-cta:hover {
+      background: #3b7ae0;
+    }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: none;
+      color: #fff;
+      font-size: 1.8rem;
+      cursor: pointer;
+    }
+
+    /* ----- HERO ----- */
+    .hero {
+      padding: 80px 0 60px;
+      background: radial-gradient(ellipse at 30% 40%, rgba(79, 140, 255, 0.08) 0%, transparent 60%);
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 24px;
+      margin-top: 50px;
+    }
+
+    .stat {
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      padding: 20px 22px;
+      border-radius: 16px;
+    }
+
+    .stat strong {
+      display: block;
+      font-size: 1rem;
+      font-weight: 600;
+      color: #fff;
+      margin-bottom: 6px;
+    }
+
+    .stat span {
+      font-size: 0.9rem;
+      color: #9aa9c0;
+    }
+
+    /* ----- SECTIONS ----- */
+    .section {
+      padding: 80px 0;
+    }
+
+    .section.alt {
+      background: #0f131c;
+    }
+
+    .section-head {
+      max-width: 700px;
+      margin-bottom: 50px;
+    }
+
+    .section-head p {
+      font-size: 1.1rem;
+    }
+
+    /* ----- CARD GRID & COURSE CATEGORY (refined) ----- */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 24px;
+    }
+
+    .course-category {
+      grid-column: 1 / -1;
+      padding: 20px 24px;
+      margin-top: 10px;
+      border-left: 3px solid #4f8cff;
+      background: rgba(79, 140, 255, 0.05);
+      border-radius: 0 16px 16px 0;
+      backdrop-filter: blur(4px);
+    }
+
+    .course-category h3 {
+      font-size: 1.4rem;
+      margin: 4px 0 6px;
+      color: #fff;
+    }
+
+    .course-category p {
+      color: #b8c6d9;
+      line-height: 1.6;
+      margin: 0;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      border-radius: 24px;
+      padding: 30px 26px;
+      transition: all 0.25s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card:hover {
+      background: rgba(255, 255, 255, 0.04);
+      border-color: rgba(79, 140, 255, 0.4);
+      transform: translateY(-6px);
+      box-shadow: 0 20px 30px -10px rgba(0, 0, 0, 0.6);
+    }
+
+    .card-icon {
+      font-size: 2.2rem;
+      margin-bottom: 16px;
+      display: inline-block;
+    }
+
+    .card h3 {
+      font-size: 1.25rem;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      margin-bottom: 24px;
+      flex: 1;
+    }
+
+    .card-link {
+      font-weight: 600;
+      font-size: 0.9rem;
+      color: #75a9ff;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: gap 0.2s;
+    }
+
+    .card:hover .card-link {
+      gap: 10px;
+      color: #a0c0ff;
+    }
+
+    /* ----- FEATURE BAND ----- */
+    .feature-band {
+      margin-top: 50px;
+      padding: 36px 40px;
+      background: rgba(79, 140, 255, 0.08);
+      border: 1px solid rgba(79, 140, 255, 0.2);
+      border-radius: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .feature-band h3 {
+      font-size: 1.4rem;
+      margin-bottom: 6px;
+    }
+
+    .feature-band p {
+      margin: 0;
+      color: #b8c6d9;
+    }
+
+    /* ----- PATH LIST ----- */
+    .path-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 30px;
+    }
+
+    .path {
+      background: rgba(255, 255, 255, 0.02);
+      padding: 28px 26px;
+      border-radius: 24px;
+      border: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .step {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      color: #75a9ff;
+      margin-bottom: 16px;
+      background: rgba(79, 140, 255, 0.12);
+      padding: 6px 12px;
+      border-radius: 40px;
+    }
+
+    .path h3 {
+      font-size: 1.25rem;
+      margin-bottom: 12px;
+    }
+
+    /* ----- FOOTER ----- */
+    .footer {
+      background: #080b10;
+      padding: 60px 0 30px;
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 50px;
+      margin-bottom: 50px;
+    }
+
+    .footer h3 {
+      font-size: 1.3rem;
+      margin-bottom: 14px;
+    }
+
+    .footer h4 {
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: #94a3b8;
+      margin-bottom: 18px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .footer-links a {
+      color: #b8c6d9;
+      font-size: 0.95rem;
+      transition: color 0.2s;
+    }
+
+    .footer-links a:hover {
+      color: #fff;
+    }
+
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      padding-top: 30px;
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+      font-size: 0.85rem;
+      color: #8b9bb5;
+    }
+
+    /* ----- RESPONSIVE ----- */
+    @media (max-width: 900px) {
+      .nav {
+        display: none;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .hero-stats {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
+
+      .feature-band {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .hero-stats {
+        grid-template-columns: 1fr;
+      }
+
+      .card-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .section {
+        padding: 50px 0;
+      }
+
+      .footer-bottom {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/" aria-label="nCloudxel Academy home">
+      <span class="brand-main">ncloudxel<span> academy</span></span>
+      <span class="brand-sub">LEARN • BUILD • GROW</span>
+    </a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="/">Home</a>
+      <a href="/courses/">Courses</a>
+      <a href="/about/">About</a>
+      <a class="nav-cta" href="/contact/">Enquire now →</a>
+    </nav>
+  </div>
+</header>
+
 <main>
-<section class="hero"><div class="container">
-<span class="eyebrow">CLOUD • DEVOPS • AUTOMATION • AI</span>
-<h1>Build practical skills.<br><span>Shape what comes next.</span></h1>
-<p class="lead">Learn the technologies behind modern digital platforms with structured learning paths, practical topics and clear course outcomes. Start with the fundamentals and progress towards real-world engineering skills.</p>
-<div class="actions"><a class="btn btn-primary" href="/courses/">Explore courses →</a><a class="btn btn-secondary" href="/learning-paths/">View learning paths</a></div>
-<div class="hero-stats"><div class="stat"><strong>Cloud foundations</strong><span>Understand cloud concepts and core services.</span></div><div class="stat"><strong>Hands-on direction</strong><span>Learn through practical topics and exercises.</span></div><div class="stat"><strong>Career-focused skills</strong><span>Build knowledge relevant to modern teams.</span></div><div class="stat"><strong>Learn at your pace</strong><span>Follow a structured path step by step.</span></div></div>
-</div></section>
-<section class="section"><div class="container"><div class="section-head"><span class="eyebrow">Start learning</span><h2>Explore our learning areas</h2><p>Choose a subject area and build your understanding one skill at a time.</p></div>
-<div class="card-grid">
-<a class="card" href="/courses/aws-cloud-fundamentals/"><span class="card-icon">☁</span><h3>AWS & Cloud Computing</h3><p>Learn cloud concepts, core AWS services, architecture foundations and operational practices.</p><span class="card-link">Explore cloud course →</span></a>
-<a class="card" href="/courses/devops-ci-cd/"><span class="card-icon">⚙</span><h3>DevOps & CI/CD</h3><p>Understand source control, build and release pipelines, automation and delivery workflows.</p><span class="card-link">Explore DevOps course →</span></a>
-<a class="card" href="/courses/terraform-iac/"><span class="card-icon">⌘</span><h3>Terraform & Infrastructure as Code</h3><p>Learn how infrastructure can be described, versioned and provisioned consistently.</p><span class="card-link">Explore Terraform course →</span></a>
-<a class="card" href="/courses/solution-architect/">
-  <span class="card-icon">🏗</span>
-  <h3>AWS Solutions Architect – Associate</h3>
-  <p>Learn AWS architecture, VPC networking, compute, storage, databases, high availability and scalable cloud solutions.</p>
-  <span class="card-link">Explore course →</span>
-</a>
 
-<a class="card" href="/courses/learning-python/">
-  <span class="card-icon">🐍</span>
-  <h3>Python Programming</h3>
-  <p>Build programming fundamentals, automation scripts, APIs, database applications and practical Python projects.</p>
-  <span class="card-link">Explore course →</span>
-</a>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+      <span class="eyebrow">CLOUD • DEVOPS • AUTOMATION • AI</span>
+      <h1>Build practical skills.<br><span>Shape what comes next.</span></h1>
+      <p class="lead">Learn the technologies behind modern digital platforms with structured learning paths, practical topics, and clear course outcomes. Start with the fundamentals and progress towards real-world engineering skills.</p>
+      <div class="actions" style="display: flex; flex-wrap: wrap; gap: 16px;">
+        <a class="btn btn-primary" href="/courses/">Explore courses →</a>
+        <a class="btn btn-secondary" href="/learning-paths/">View learning paths</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>Cloud foundations</strong><span>Understand cloud concepts and core services.</span></div>
+        <div class="stat"><strong>Hands-on direction</strong><span>Learn through practical topics and exercises.</span></div>
+        <div class="stat"><strong>Career-focused skills</strong><span>Build knowledge relevant to modern teams.</span></div>
+        <div class="stat"><strong>Learn at your pace</strong><span>Follow a structured path step by step.</span></div>
+      </div>
+    </div>
+  </section>
 
-<a class="card" href="/courses/cloud-practitioner/">
-  <span class="card-icon">☁</span>
-  <h3>AWS Cloud Practitioner</h3>
-  <p>Start with cloud computing concepts, core AWS services, security, pricing, billing and cloud fundamentals.</p>
-  <span class="card-link">Explore course →</span>
-</a>
+  <!-- COURSE GRID -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Start learning</span>
+        <h2>Explore our learning areas</h2>
+        <p>Choose a subject area and build your understanding one skill at a time.</p>
+      </div>
 
-<a class="card" href="/courses/aws-devops/">
-  <span class="card-icon">⚙</span>
-  <h3>AWS DevOps Engineer – Professional</h3>
-  <p>Master CI/CD, Terraform, automation, containers, deployment strategies, monitoring and DevSecOps practices.</p>
-  <span class="card-link">Explore course →</span>
-</a>
+      <div class="card-grid">
+        <!-- 01. Foundation -->
+        <div class="course-category">
+          <span class="eyebrow">01 · FOUNDATION</span>
+          <h3>Beginner</h3>
+          <p>Build a strong understanding of cloud computing and artificial intelligence fundamentals.</p>
+        </div>
+        <a class="card" href="/courses/cloud-practitioner/">
+          <span class="card-icon">☁</span>
+          <h3>AWS Cloud Practitioner</h3>
+          <p>Learn cloud concepts, core AWS services, security, pricing, billing and the fundamentals of cloud adoption.</p>
+          <span class="card-link">Explore course →</span>
+        </a>
+        <a class="card" href="/courses/ai-practitioner/">
+          <span class="card-icon">🤖</span>
+          <h3>AWS AI Practitioner</h3>
+          <p>Understand AI, machine learning and generative AI concepts, AWS AI services, responsible AI and practical business use cases.</p>
+          <span class="card-link">Explore course →</span>
+        </a>
 
-<a class="card" href="/courses/cloudops-engineer/">
-  <span class="card-icon">🖥</span>
-  <h3>AWS CloudOps Engineer – Associate</h3>
-  <p>Learn AWS infrastructure operations, monitoring, troubleshooting, backups, patching and incident management.</p>
-  <span class="card-link">Explore course →</span>
-</a>
-</div><div class="feature-band"><div><h3>Not sure where to begin?</h3><p>Use a learning path to understand the recommended order of topics.</p></div><a class="btn btn-primary" href="/learning-paths/">Find your learning path →</a></div>
-</div></section>
-<section class="section alt"><div class="container"><div class="section-head"><span class="eyebrow">A clear progression</span><h2>Learn in a structured way</h2><p>Move from understanding the concepts to applying them in guided practice.</p></div>
-<div class="path-list"><div class="path"><span class="step">01 · UNDERSTAND</span><h3>Learn the foundations</h3><p>Build a clear understanding of terminology, concepts, components and architecture.</p></div><div class="path"><span class="step">02 · PRACTISE</span><h3>Work through examples</h3><p>Reinforce concepts with practical walkthroughs, exercises and small projects.</p></div><div class="path"><span class="step">03 · APPLY</span><h3>Connect skills to real work</h3><p>Understand common engineering scenarios, trade-offs and operational considerations.</p></div></div>
-</div></section>
-</main><footer class="footer"><div class="container"><div class="footer-grid">
-<div><h3>ncloudxel <span style="color:#75a9ff">ACADEMY</span></h3><p>Practical technology learning for people building skills in cloud, DevOps, automation and modern platforms.</p></div>
-<div><h4>Explore</h4><div class="footer-links"><a href="/courses/">All courses</a><a href="/learning-paths/">Learning paths</a><a href="/about/">About the Academy</a></div></div>
-<div><h4>Connect</h4><div class="footer-links"><a href="/contact/">Course enquiries</a><a href="mailto:info@ncloudxel.in">info@ncloudxel.in</a><a href="https://www.ncloudxel.in/">ncloudxel.in</a></div></div>
-</div><div class="footer-bottom"><span>© 2026 nCloudxel Academy. All rights reserved.</span><span>Independent learning resources · India • Global</span></div></div></footer><script src="/assets/js/main.js"></script></body></html>
+        <!-- 02. Associate -->
+        <div class="course-category">
+          <span class="eyebrow">02 · ASSOCIATE</span>
+          <h3>Intermediate</h3>
+          <p>Develop practical skills to build, deploy, operate and design solutions on AWS.</p>
+        </div>
+        <a class="card" href="/courses/solution-architect-associate/">
+          <span class="card-icon">🏗</span>
+          <h3>AWS Solutions Architect – Associate</h3>
+          <p>Design secure, resilient and cost-effective AWS architectures using networking, compute, storage, databases and high availability.</p>
+          <span class="card-link">Explore course →</span>
+        </a>
+        <a class="card" href="/courses/cloudops-engineer/">
+          <span class="card-icon">🖥</span>
+          <h3>AWS CloudOps Engineer – Associate</h3>
+          <p>Build skills in AWS infrastructure operations, monitoring, troubleshooting, networking, backups, patching and incident response.</p>
+          <span class="card-link">Explore course →</span>
+        </a>
+
+        <!-- 03. Professional -->
+        <div class="course-category">
+          <span class="eyebrow">03 · PROFESSIONAL</span>
+          <h3>Advanced</h3>
+          <p>Master complex architectures, enterprise-scale delivery, automation and generative AI development.</p>
+        </div>
+        <a class="card" href="/courses/solution-architect-professional/">
+          <span class="card-icon">🏛</span>
+          <h3>AWS Solutions Architect – Professional</h3>
+          <p>Master enterprise architecture, multi-account environments, hybrid connectivity, migrations, resilience, security and cost optimisation.</p>
+          <span class="card-link">Explore course →</span>
+        </a>
+        <a class="card" href="/courses/aws-devops/">
+          <span class="card-icon">⚙</span>
+          <h3>AWS DevOps Engineer – Professional</h3>
+          <p>Master CI/CD, infrastructure as code, automation, containers, deployment strategies, monitoring and DevSecOps practices.</p>
+          <span class="card-link">Explore course →</span>
+        </a>
+
+        <!-- 04. Specialty -->
+        <div class="course-category">
+          <span class="eyebrow">04 · SPECIALTY</span>
+          <h3>Expert</h3>
+          <p>Develop deep technical expertise in AWS security and advanced networking.</p>
+        </div>
+        <a class="card" href="/courses/security-specialty/">
+          <span class="card-icon">🔐</span>
+          <h3>AWS Security – Specialty</h3>
+          <p>Learn advanced cloud security, identity and access management, data protection, infrastructure security, incident response and compliance.</p>
+          <span class="card-link">Explore course →</span>
+        </a>
+        <a class="card" href="/courses/advanced-networking-specialty/">
+          <span class="card-icon">🌐</span>
+          <h3>AWS Advanced Networking – Specialty</h3>
+          <p>Study complex AWS and hybrid network architectures, routing, connectivity, network security, automation and troubleshooting.</p>
+          <span class="card-link">Explore course →</span>
+        </a>
+
+        <!-- Python -->
+        <div class="course-category">
+          <span class="eyebrow">05 · PROGRAMMING</span>
+          <h3>Python Development</h3>
+          <p>Build programming and automation skills that complement cloud, DevOps, data and AI learning.</p>
+        </div>
+        <a class="card" href="/courses/learning-python/">
+          <span class="card-icon">🐍</span>
+          <h3>Python Programming</h3>
+          <p>Learn Python from fundamentals to intermediate programming, scripting, automation, APIs, data handling and practical projects.</p>
+          <span class="card-link">Explore course →</span>
+        </a>
+      </div>
+
+      <div class="feature-band">
+        <div>
+          <h3>Not sure where to begin?</h3>
+          <p>Use a learning path to understand the recommended order of topics.</p>
+        </div>
+        <a class="btn btn-primary" href="/learning-paths/">Find your learning path →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- STRUCTURED LEARNING -->
+  <section class="section alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">A clear progression</span>
+        <h2>Learn in a structured way</h2>
+        <p>Move from understanding the concepts to applying them in guided practice.</p>
+      </div>
+      <div class="path-list">
+        <div class="path">
+          <span class="step">01 · UNDERSTAND</span>
+          <h3>Learn the foundations</h3>
+          <p>Build a clear understanding of terminology, concepts, components and architecture.</p>
+        </div>
+        <div class="path">
+          <span class="step">02 · PRACTISE</span>
+          <h3>Work through examples</h3>
+          <p>Reinforce concepts with practical walkthroughs, exercises and small projects.</p>
+        </div>
+        <div class="path">
+          <span class="step">03 · APPLY</span>
+          <h3>Connect skills to real work</h3>
+          <p>Understand common engineering scenarios, trade-offs and operational considerations.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>ncloudxel <span style="color:#75a9ff">ACADEMY</span></h3>
+        <p style="max-width: 320px; margin-top: 12px;">Practical technology learning for people building skills in cloud, DevOps, automation and modern platforms.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <div class="footer-links">
+          <a href="/courses/">All courses</a>
+          <a href="/about/">About the Academy</a>
+        </div>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <div class="footer-links">
+          <a href="/contact/">Course enquiries</a>
+          <a href="mailto:info@ncloudxel.in">info@ncloudxel.in</a>
+          <a href="https://www.ncloudxel.in/">Parent Website</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 nCloudxel Academy. All rights reserved.</span>
+      <span>Independent learning resources · India • Global</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Simple mobile menu toggle placeholder
+  document.querySelector('.menu-toggle')?.addEventListener('click', function() {
+    const nav = document.querySelector('.nav');
+    if (nav) {
+      nav.style.display = nav.style.display === 'flex' ? 'none' : 'flex';
+    }
+  });
+</script>
+</body>
+</html>
