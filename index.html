@@ -3,8 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Home | nCloudxel Academy – Build practical cloud & AI skills</title>
-  <meta name="description" content="Build practical Cloud, AWS, DevOps, Automation and AI skills with nCloudxel Academy. New batch starts 13 January 2027. Enrol now.">
+  <title>nCloudxel Academy – Horizontal course levels</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
@@ -129,6 +128,8 @@
       padding: 20px 0;
       border-bottom: 1px solid rgba(255, 255, 255, 0.05);
       background: #0b0f17;
+      position: relative;
+      z-index: 5;
     }
 
     .header-inner {
@@ -200,288 +201,7 @@
       cursor: pointer;
     }
 
-    /* ----- HERO ----- */
-    .hero {
-      padding: 80px 0 60px;
-      background: radial-gradient(ellipse at 30% 40%, rgba(79, 140, 255, 0.08) 0%, transparent 60%);
-    }
-
-    .hero-stats {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-      gap: 24px;
-      margin-top: 50px;
-    }
-
-    .stat {
-      background: rgba(255, 255, 255, 0.02);
-      border: 1px solid rgba(255, 255, 255, 0.06);
-      padding: 20px 22px;
-      border-radius: 16px;
-    }
-
-    .stat strong {
-      display: block;
-      font-size: 1rem;
-      font-weight: 600;
-      color: #fff;
-      margin-bottom: 6px;
-    }
-
-    .stat span {
-      font-size: 0.9rem;
-      color: #9aa9c0;
-    }
-
-    /* ----- SECTIONS ----- */
-    .section {
-      padding: 80px 0;
-    }
-
-    .section.alt {
-      background: #0f131c;
-    }
-
-    .section-head {
-      max-width: 700px;
-      margin-bottom: 50px;
-    }
-
-    .section-head p {
-      font-size: 1.1rem;
-    }
-
-    /* ----- CARD GRID & COURSE CATEGORY (refined) ----- */
-    .card-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-      gap: 24px;
-    }
-
-    .course-category {
-      grid-column: 1 / -1;
-      padding: 20px 24px;
-      margin-top: 10px;
-      border-left: 3px solid #4f8cff;
-      background: rgba(79, 140, 255, 0.05);
-      border-radius: 0 16px 16px 0;
-      backdrop-filter: blur(4px);
-    }
-
-    .course-category h3 {
-      font-size: 1.4rem;
-      margin: 4px 0 6px;
-      color: #fff;
-    }
-
-    .course-category p {
-      color: #b8c6d9;
-      line-height: 1.6;
-      margin: 0;
-    }
-
-    .card {
-      background: rgba(255, 255, 255, 0.02);
-      border: 1px solid rgba(255, 255, 255, 0.06);
-      border-radius: 24px;
-      padding: 30px 26px;
-      transition: all 0.25s ease;
-      display: flex;
-      flex-direction: column;
-    }
-
-    .card:hover {
-      background: rgba(255, 255, 255, 0.04);
-      border-color: rgba(79, 140, 255, 0.4);
-      transform: translateY(-6px);
-      box-shadow: 0 20px 30px -10px rgba(0, 0, 0, 0.6);
-    }
-
-    .card-icon {
-      font-size: 2.2rem;
-      margin-bottom: 16px;
-      display: inline-block;
-    }
-
-    .card h3 {
-      font-size: 1.25rem;
-      margin-bottom: 10px;
-    }
-
-    .card p {
-      font-size: 0.95rem;
-      margin-bottom: 24px;
-      flex: 1;
-    }
-
-    .card-link {
-      font-weight: 600;
-      font-size: 0.9rem;
-      color: #75a9ff;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      transition: gap 0.2s;
-    }
-
-    .card:hover .card-link {
-      gap: 10px;
-      color: #a0c0ff;
-    }
-
-    /* ----- FEATURE BAND ----- */
-    .feature-band {
-      margin-top: 50px;
-      padding: 36px 40px;
-      background: rgba(79, 140, 255, 0.08);
-      border: 1px solid rgba(79, 140, 255, 0.2);
-      border-radius: 24px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 24px;
-    }
-
-    .feature-band h3 {
-      font-size: 1.4rem;
-      margin-bottom: 6px;
-    }
-
-    .feature-band p {
-      margin: 0;
-      color: #b8c6d9;
-    }
-
-    /* ----- PATH LIST ----- */
-    .path-list {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 30px;
-    }
-
-    .path {
-      background: rgba(255, 255, 255, 0.02);
-      padding: 28px 26px;
-      border-radius: 24px;
-      border: 1px solid rgba(255, 255, 255, 0.05);
-    }
-
-    .step {
-      display: inline-block;
-      font-size: 0.75rem;
-      font-weight: 700;
-      letter-spacing: 0.5px;
-      color: #75a9ff;
-      margin-bottom: 16px;
-      background: rgba(79, 140, 255, 0.12);
-      padding: 6px 12px;
-      border-radius: 40px;
-    }
-
-    .path h3 {
-      font-size: 1.25rem;
-      margin-bottom: 12px;
-    }
-
-    /* ----- FOOTER ----- */
-    .footer {
-      background: #080b10;
-      padding: 60px 0 30px;
-      border-top: 1px solid rgba(255, 255, 255, 0.05);
-    }
-
-    .footer-grid {
-      display: grid;
-      grid-template-columns: 2fr 1fr 1fr;
-      gap: 50px;
-      margin-bottom: 50px;
-    }
-
-    .footer h3 {
-      font-size: 1.3rem;
-      margin-bottom: 14px;
-    }
-
-    .footer h4 {
-      font-size: 0.9rem;
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
-      color: #94a3b8;
-      margin-bottom: 18px;
-    }
-
-    .footer-links {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-
-    .footer-links a {
-      color: #b8c6d9;
-      font-size: 0.95rem;
-      transition: color 0.2s;
-    }
-
-    .footer-links a:hover {
-      color: #fff;
-    }
-
-    .footer-bottom {
-      display: flex;
-      justify-content: space-between;
-      padding-top: 30px;
-      border-top: 1px solid rgba(255, 255, 255, 0.05);
-      font-size: 0.85rem;
-      color: #8b9bb5;
-    }
-
-    /* ----- RESPONSIVE ----- */
-    @media (max-width: 900px) {
-      .nav {
-        display: none;
-      }
-
-      .menu-toggle {
-        display: block;
-      }
-
-      .hero-stats {
-        grid-template-columns: 1fr 1fr;
-      }
-
-      .footer-grid {
-        grid-template-columns: 1fr;
-        gap: 30px;
-      }
-
-      .feature-band {
-        flex-direction: column;
-        align-items: flex-start;
-      }
-    }
-
-    @media (max-width: 600px) {
-      .hero-stats {
-        grid-template-columns: 1fr;
-      }
-
-      .card-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .section {
-        padding: 50px 0;
-      }
-
-      .footer-bottom {
-        flex-direction: column;
-        gap: 10px;
-        text-align: center;
-      }
-    }
-
-    /* ----- JANUARY 2027 BATCH CAMPAIGN ----- */
+    /* ----- JANUARY 2027 BATCH STRIP ----- */
     .batch-strip {
       background: linear-gradient(100deg, #17396f 0%, #2458a6 52%, #17396f 100%);
       border-top: 1px solid rgba(145, 188, 255, .22);
@@ -519,6 +239,8 @@
       white-space: nowrap;
     }
     .batch-strip a:hover { transform: translateY(-2px); background: #eaf2ff; }
+
+    /* ----- HERO ----- */
     .hero {
       position: relative;
       overflow: hidden;
@@ -583,16 +305,199 @@
     .hero-panel .btn { width: 100%; border-radius: 12px; }
     .hero-panel .small-note { margin-top: 12px; color: #9eb2d0; font-size: .76rem; text-align: center; }
     .hero-stats { margin-top: 56px; }
-    .stat { transition: border-color .2s ease, transform .2s ease; }
-    .stat:hover { border-color: rgba(79,140,255,.35); transform: translateY(-3px); }
-    .section-head { margin-bottom: 38px; }
-    .course-category { margin-top: 20px; }
-    .card { min-height: 285px; }
-    .card-link { margin-top: auto; }
-    .feature-band {
-      background: linear-gradient(110deg, rgba(79,140,255,.14), rgba(79,140,255,.045));
-      border-color: rgba(79,140,255,.27);
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 24px;
     }
+    .stat {
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      padding: 20px 22px;
+      border-radius: 16px;
+      transition: border-color .2s ease, transform .2s ease;
+    }
+    .stat:hover { border-color: rgba(79,140,255,.35); transform: translateY(-3px); }
+    .stat strong {
+      display: block;
+      font-size: 1rem;
+      font-weight: 600;
+      color: #fff;
+      margin-bottom: 6px;
+    }
+    .stat span {
+      font-size: 0.9rem;
+      color: #9aa9c0;
+    }
+
+    /* ----- SECTIONS ----- */
+    .section {
+      padding: 80px 0;
+    }
+    .section.alt {
+      background: #0f131c;
+    }
+    .section-head {
+      max-width: 700px;
+      margin-bottom: 38px;
+    }
+    .section-head p {
+      font-size: 1.1rem;
+    }
+
+    /* ----- HORIZONTAL COURSE LEVELS (NEW) ----- */
+    .levels-horizontal {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-bottom: 38px;
+    }
+
+    .level-column {
+      display: flex;
+      flex-direction: column;
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      border-radius: 24px;
+      padding: 26px 22px;
+      transition: border-color 0.25s ease, background 0.25s ease;
+      height: 100%;
+    }
+
+    .level-column:hover {
+      background: rgba(255, 255, 255, 0.04);
+      border-color: rgba(79, 140, 255, 0.35);
+    }
+
+    .level-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 16px;
+    }
+
+    .level-tag {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      color: #75a9ff;
+      background: rgba(79, 140, 255, 0.12);
+      padding: 5px 12px;
+      border-radius: 40px;
+    }
+
+    .level-icon {
+      font-size: 1.8rem;
+      opacity: 0.9;
+    }
+
+    .level-column h3 {
+      font-size: 1.2rem;
+      margin-bottom: 8px;
+      color: #fff;
+    }
+
+    .level-column > p {
+      font-size: 0.9rem;
+      margin-bottom: 20px;
+      color: #b8c6d9;
+    }
+
+    .level-courses {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      flex: 1;
+    }
+
+    .mini-card {
+      display: block;
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      border-radius: 14px;
+      padding: 14px 16px;
+      transition: all 0.2s ease;
+    }
+
+    .mini-card:hover {
+      background: rgba(79, 140, 255, 0.08);
+      border-color: rgba(79, 140, 255, 0.3);
+      transform: translateX(4px);
+    }
+
+    .mini-card h4 {
+      font-size: 0.95rem;
+      margin-bottom: 4px;
+      color: #fff;
+    }
+
+    .mini-card p {
+      font-size: 0.8rem;
+      color: #9aa9c0;
+      margin: 0;
+      line-height: 1.4;
+    }
+
+    .mini-card .mini-link {
+      display: inline-block;
+      margin-top: 8px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #75a9ff;
+    }
+
+    /* ----- FEATURE BAND ----- */
+    .feature-band {
+      margin-top: 50px;
+      padding: 36px 40px;
+      background: linear-gradient(110deg, rgba(79,140,255,.14), rgba(79,140,255,.045));
+      border: 1px solid rgba(79,140,255,.27);
+      border-radius: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+    .feature-band h3 {
+      font-size: 1.4rem;
+      margin-bottom: 6px;
+    }
+    .feature-band p {
+      margin: 0;
+      color: #b8c6d9;
+    }
+
+    /* ----- PATH LIST ----- */
+    .path-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 30px;
+    }
+    .path {
+      background: rgba(255, 255, 255, 0.02);
+      padding: 28px 26px;
+      border-radius: 24px;
+      border: 1px solid rgba(255, 255, 255, 0.05);
+    }
+    .step {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      color: #75a9ff;
+      margin-bottom: 16px;
+      background: rgba(79, 140, 255, 0.12);
+      padding: 6px 12px;
+      border-radius: 40px;
+    }
+    .path h3 {
+      font-size: 1.25rem;
+      margin-bottom: 12px;
+    }
+
+    /* ----- ENROL CTA ----- */
     .enrol-cta {
       margin-top: 54px;
       padding: 42px;
@@ -607,13 +512,97 @@
     .enrol-cta h2 { margin: 10px 0; font-size: clamp(1.7rem, 3vw, 2.25rem); }
     .enrol-cta p { max-width: 650px; }
     .enrol-cta .btn { white-space: nowrap; }
-    .site-header { position: relative; z-index: 5; }
+
+    /* ----- FOOTER ----- */
+    .footer {
+      background: #080b10;
+      padding: 60px 0 30px;
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 50px;
+      margin-bottom: 50px;
+    }
+    .footer h3 {
+      font-size: 1.3rem;
+      margin-bottom: 14px;
+    }
+    .footer h4 {
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: #94a3b8;
+      margin-bottom: 18px;
+    }
+    .footer-links {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .footer-links a {
+      color: #b8c6d9;
+      font-size: 0.95rem;
+      transition: color 0.2s;
+    }
+    .footer-links a:hover {
+      color: #fff;
+    }
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      padding-top: 30px;
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+      font-size: 0.85rem;
+      color: #8b9bb5;
+    }
+
+    /* ----- RESPONSIVE ----- */
+    @media (max-width: 1000px) {
+      .levels-horizontal {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
     @media (max-width: 900px) {
+      .nav {
+        display: none;
+      }
+      .menu-toggle {
+        display: block;
+      }
       .hero-layout { grid-template-columns: 1fr; gap: 38px; }
       .hero-panel { max-width: 560px; }
+      .hero-stats {
+        grid-template-columns: 1fr 1fr;
+      }
       .enrol-cta { align-items: flex-start; flex-direction: column; }
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
+      .feature-band {
+        flex-direction: column;
+        align-items: flex-start;
+      }
     }
-    @media (max-width: 600px) {
+
+    @media (max-width: 640px) {
+      .hero-stats {
+        grid-template-columns: 1fr;
+      }
+      .levels-horizontal {
+        grid-template-columns: 1fr;
+      }
+      .section {
+        padding: 50px 0;
+      }
+      .footer-bottom {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+      }
       .batch-strip-inner { flex-wrap: wrap; gap: 8px 12px; font-size: .82rem; }
       .batch-strip a { padding: 7px 13px; }
       .hero { padding: 52px 0 44px; }
@@ -621,7 +610,6 @@
       .hero-stats { margin-top: 36px; }
       .enrol-cta { padding: 28px 22px; }
     }
-
   </style>
 </head>
 <body>
@@ -634,14 +622,10 @@
     </a>
     <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
     <nav class="nav" aria-label="Main navigation">
-<!--       <a href="/">Home</a>
-      <a href="/courses/">Courses</a>
-      <a href="/about/">About</a> -->
       <a class="nav-cta" href="/contact/">Enquire now →</a>
     </nav>
   </div>
 </header>
-
 
 <div class="batch-strip" role="region" aria-label="January 2027 new batch announcement">
   <div class="container batch-strip-inner">
@@ -692,104 +676,112 @@
     </div>
   </section>
 
-  <!-- COURSE GRID -->
+  <!-- HORIZONTAL COURSE LEVELS (NEW) -->
   <section class="section">
     <div class="container">
       <div class="section-head">
         <span class="eyebrow">Start learning</span>
         <h2>Explore our learning areas</h2>
-        <p>Choose a subject area and build your understanding one skill at a time.</p>
+        <p>Choose your level and build your understanding one skill at a time. Beginner, intermediate and expert courses presented horizontally for a clear overview.</p>
       </div>
 
-      <div class="card-grid">
-        <!-- 01. Foundation -->
-        <div class="course-category">
-          <span class="eyebrow">01 · FOUNDATION</span>
+      <!-- HORIZONTAL GRID: Beginner | Intermediate | Expert -->
+      <div class="levels-horizontal">
+
+        <!-- BEGINNER COLUMN -->
+        <div class="level-column">
+          <div class="level-header">
+            <span class="level-tag">01 · FOUNDATION</span>
+            <span class="level-icon">🌱</span>
+          </div>
           <h3>Beginner</h3>
           <p>Build a strong understanding of cloud computing and artificial intelligence fundamentals.</p>
+          <div class="level-courses">
+            <a class="mini-card" href="/courses/cloud-practitioner/">
+              <h4>☁ AWS Cloud Practitioner</h4>
+              <p>Cloud concepts, core AWS services, security, pricing, billing and cloud adoption fundamentals.</p>
+              <span class="mini-link">Explore course →</span>
+            </a>
+            <a class="mini-card" href="/courses/ai-practitioner/">
+              <h4>🤖 AWS AI Practitioner</h4>
+              <p>AI, machine learning, generative AI concepts, AWS AI services, responsible AI and business use cases.</p>
+              <span class="mini-link">Explore course →</span>
+            </a>
+          </div>
         </div>
-        <a class="card" href="/courses/cloud-practitioner/">
-          <span class="card-icon">☁</span>
-          <h3>AWS Cloud Practitioner</h3>
-          <p>Learn cloud concepts, core AWS services, security, pricing, billing and the fundamentals of cloud adoption.</p>
-          <span class="card-link">Explore course →</span>
-        </a>
-        <a class="card" href="/courses/ai-practitioner/">
-          <span class="card-icon">🤖</span>
-          <h3>AWS AI Practitioner</h3>
-          <p>Understand AI, machine learning and generative AI concepts, AWS AI services, responsible AI and practical business use cases.</p>
-          <span class="card-link">Explore course →</span>
-        </a>
 
-        <!-- 02. Associate -->
-        <div class="course-category">
-          <span class="eyebrow">02 · ASSOCIATE</span>
+        <!-- INTERMEDIATE COLUMN -->
+        <div class="level-column">
+          <div class="level-header">
+            <span class="level-tag">02 · ASSOCIATE</span>
+            <span class="level-icon">🚀</span>
+          </div>
           <h3>Intermediate</h3>
           <p>Develop practical skills to build, deploy, operate and design solutions on AWS.</p>
+          <div class="level-courses">
+            <a class="mini-card" href="/courses/solution-architect-associate/">
+              <h4>🏗 AWS Solutions Architect – Associate</h4>
+              <p>Design secure, resilient and cost-effective AWS architectures using networking, compute, storage and databases.</p>
+              <span class="mini-link">Explore course →</span>
+            </a>
+            <a class="mini-card" href="/courses/cloudops-engineer/">
+              <h4>🖥 AWS CloudOps Engineer – Associate</h4>
+              <p>AWS infrastructure operations, monitoring, troubleshooting, networking, backups, patching and incident response.</p>
+              <span class="mini-link">Explore course →</span>
+            </a>
+          </div>
         </div>
-        <a class="card" href="/courses/solution-architect-associate/">
-          <span class="card-icon">🏗</span>
-          <h3>AWS Solutions Architect – Associate</h3>
-          <p>Design secure, resilient and cost-effective AWS architectures using networking, compute, storage, databases and high availability.</p>
-          <span class="card-link">Explore course →</span>
-        </a>
-        <a class="card" href="/courses/cloudops-engineer/">
-          <span class="card-icon">🖥</span>
-          <h3>AWS CloudOps Engineer – Associate</h3>
-          <p>Build skills in AWS infrastructure operations, monitoring, troubleshooting, networking, backups, patching and incident response.</p>
-          <span class="card-link">Explore course →</span>
-        </a>
 
-        <!-- 03. Professional -->
-        <div class="course-category">
-          <span class="eyebrow">03 · PROFESSIONAL</span>
-          <h3>Advanced</h3>
-          <p>Master complex architectures, enterprise-scale delivery, automation and generative AI development.</p>
-        </div>
-        <a class="card" href="/courses/solution-architect-professional/">
-          <span class="card-icon">🏛</span>
-          <h3>AWS Solutions Architect – Professional</h3>
-          <p>Master enterprise architecture, multi-account environments, hybrid connectivity, migrations, resilience, security and cost optimisation.</p>
-          <span class="card-link">Explore course →</span>
-        </a>
-        <a class="card" href="/courses/aws-devops/">
-          <span class="card-icon">⚙</span>
-          <h3>AWS DevOps Engineer – Professional</h3>
-          <p>Master CI/CD, infrastructure as code, automation, containers, deployment strategies, monitoring and DevSecOps practices.</p>
-          <span class="card-link">Explore course →</span>
-        </a>
-
-        <!-- 04. Specialty -->
-        <div class="course-category">
-          <span class="eyebrow">04 · SPECIALTY</span>
+        <!-- EXPERT COLUMN -->
+        <div class="level-column">
+          <div class="level-header">
+            <span class="level-tag">03 · PROFESSIONAL & SPECIALTY</span>
+            <span class="level-icon">🏆</span>
+          </div>
           <h3>Expert</h3>
-          <p>Develop deep technical expertise in AWS security and advanced networking.</p>
+          <p>Master complex architectures, enterprise-scale delivery, automation and generative AI development.</p>
+          <div class="level-courses">
+            <a class="mini-card" href="/courses/solution-architect-professional/">
+              <h4>🏛 AWS Solutions Architect – Professional</h4>
+              <p>Enterprise architecture, multi-account environments, hybrid connectivity, migrations, resilience and cost optimisation.</p>
+              <span class="mini-link">Explore course →</span>
+            </a>
+            <a class="mini-card" href="/courses/aws-devops/">
+              <h4>⚙ AWS DevOps Engineer – Professional</h4>
+              <p>CI/CD, infrastructure as code, automation, containers, deployment strategies, monitoring and DevSecOps practices.</p>
+              <span class="mini-link">Explore course →</span>
+            </a>
+            <a class="mini-card" href="/courses/security-specialty/">
+              <h4>🔐 AWS Security – Specialty</h4>
+              <p>Advanced cloud security, IAM, data protection, infrastructure security, incident response and compliance.</p>
+              <span class="mini-link">Explore course →</span>
+            </a>
+            <a class="mini-card" href="/courses/advanced-networking-specialty/">
+              <h4>🌐 AWS Advanced Networking – Specialty</h4>
+              <p>Complex AWS and hybrid network architectures, routing, connectivity, network security, automation and troubleshooting.</p>
+              <span class="mini-link">Explore course →</span>
+            </a>
+          </div>
         </div>
-        <a class="card" href="/courses/security-specialty/">
-          <span class="card-icon">🔐</span>
-          <h3>AWS Security – Specialty</h3>
-          <p>Learn advanced cloud security, identity and access management, data protection, infrastructure security, incident response and compliance.</p>
-          <span class="card-link">Explore course →</span>
-        </a>
-        <a class="card" href="/courses/advanced-networking-specialty/">
-          <span class="card-icon">🌐</span>
-          <h3>AWS Advanced Networking – Specialty</h3>
-          <p>Study complex AWS and hybrid network architectures, routing, connectivity, network security, automation and troubleshooting.</p>
-          <span class="card-link">Explore course →</span>
-        </a>
 
-        <!-- Python -->
-        <div class="course-category">
-          <span class="eyebrow">05 · PROGRAMMING</span>
-          <h3>Python Development</h3>
-          <p>Build programming and automation skills that complement cloud, DevOps, data and AI learning.</p>
+      </div>
+
+      <!-- PYTHON PROGRAMMING (AS A SEPARATE HORIZONTAL CARD BELOW) -->
+      <div class="course-category" style="margin-top:0;">
+        <span class="eyebrow">04 · PROGRAMMING</span>
+        <h3>Python Development</h3>
+        <p>Build programming and automation skills that complement cloud, DevOps, data and AI learning.</p>
+      </div>
+
+      <div class="levels-horizontal" style="margin-top:20px;">
+        <div class="level-column" style="grid-column: 1 / -1; flex-direction: row; align-items: center; gap: 24px; flex-wrap: wrap;">
+          <a class="mini-card" href="/courses/learning-python/" style="flex: 1; min-width: 260px;">
+            <h4>🐍 Python Programming</h4>
+            <p>Learn Python from fundamentals to intermediate programming, scripting, automation, APIs, data handling and practical projects.</p>
+            <span class="mini-link">Explore course →</span>
+          </a>
+          <a class="btn btn-primary" href="/courses/learning-python/" style="white-space: nowrap;">Start Python course →</a>
         </div>
-        <a class="card" href="/courses/learning-python/">
-          <span class="card-icon">🐍</span>
-          <h3>Python Programming</h3>
-          <p>Learn Python from fundamentals to intermediate programming, scripting, automation, APIs, data handling and practical projects.</p>
-          <span class="card-link">Explore course →</span>
-        </a>
       </div>
 
       <div class="feature-band">
@@ -877,7 +869,6 @@
 </footer>
 
 <script>
-  // Simple mobile menu toggle placeholder
   document.querySelector('.menu-toggle')?.addEventListener('click', function() {
     const nav = document.querySelector('.nav');
     if (nav) {
