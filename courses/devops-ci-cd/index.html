@@ -12,4 +12,23 @@
 <div><h3>ncloudxel <span style="color:#75a9ff">ACADEMY</span></h3><p>Practical technology learning for people building skills in cloud, DevOps, automation and modern platforms.</p></div>
 <div><h4>Explore</h4><div class="footer-links"><a href="/courses/">All courses</a><a href="/learning-paths/">Learning paths</a><a href="/about/">About the Academy</a></div></div>
 <div><h4>Connect</h4><div class="footer-links"><a href="/contact/">Course enquiries</a><a href="mailto:info@ncloudxel.in">info@ncloudxel.in</a><a href="https://www.ncloudxel.in/">ncloudxel.in</a></div></div>
-</div><div class="footer-bottom"><span>© 2026 nCloudxel Academy. All rights reserved.</span><span>Independent learning resources · India • Global</span></div></div></footer><script src="/assets/js/main.js"></script></body></html>
+</div><div class="footer-bottom"><span>© 2026 nCloudxel Academy. All rights reserved.</span><span>Independent learning resources · India • Global</span></div></div></footer><script src="/assets/js/main.js"></script>
+
+<script>
+document.addEventListener('contextmenu', e => e.preventDefault());
+document.addEventListener('keydown', e => {
+  if (
+    e.key === 'F12' ||
+    (e.ctrlKey && ['u','s','c','p'].includes(e.key.toLowerCase()))
+  ) e.preventDefault();
+});
+  const toggle = document.querySelector(".nav-toggle");
+const nav = document.querySelector(".nav-links");
+
+if (toggle) {
+  toggle.addEventListener("click", () => {
+    nav.classList.toggle("active");
+  });
+}
+</script>
+</body></html>
